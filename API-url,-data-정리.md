@@ -136,4 +136,4 @@ history
 (id 자동생성) 
 
 ```	
-* hisory에 createdTime 컬럼 추가예정
+* history에 createdTime 컬럼 추가예정
