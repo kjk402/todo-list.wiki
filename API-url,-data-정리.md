@@ -133,6 +133,7 @@ history
         "toColumnId": 2
     }
 ]
-(id 자동생성)
+(id 자동생성) 
 
 ```	
+* hisory에 createdTime 컬럼 추가예정
