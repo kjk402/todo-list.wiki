@@ -136,4 +136,16 @@ history
 (id 자동생성) 
 
 ```	
-* history에 createdTime 컬럼 추가예정
+* history에 createdTime 컬럼 추가 완료
+```	
+[
+    {
+        "id": 1,
+        "action": "ADD",
+        "title": "test",
+        "fromColumnId": 3,
+        "toColumnId": null,
+        "createdTime": "2021-04-09 15:10"
+    }
+]
+```	
