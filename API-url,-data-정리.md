@@ -1,4 +1,4 @@
-'''
+=============================
 card : 
        -view: [get {
 	 url: /cards
@@ -28,5 +28,5 @@ history:
         -view: [get{
 	   url: /historys
 	}]
-'''
+
 	
