@@ -87,7 +87,8 @@ card
          ex) DELETE localhost:8080/card/57
 
 5. move : /card/{id}/move/{columnId}/{index}
-        Id로 card 지정후 columnId 로 이동, 그 column 의 몇번 째로 이동하는 지 index로 받는다.
+        Id로 card 지정후 columnId 로 이동, 
+        그 column 의 몇번 째로 이동하는 지 index로 받는다.
         ex) PUT localhost:8080/card/54/move/3/2 
          (54번 카드의 columnId를 3으로 변경, 두번째 위치로 삽입한다.)
 =>
