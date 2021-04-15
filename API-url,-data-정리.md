@@ -153,3 +153,34 @@ history
     }
 ]
 ```	
+
+data 구조 변경(2021-04-15)
+```
+{
+    "cards": [
+        {
+            "id": 1,
+            "title": "test",
+            "contents": "test",
+            "columnId": 2,
+            "createdTime": "2021-04-15 17:18",
+            "flag": 10.0
+        }
+    ]
+}
+
+===================================
+{
+    "history": [
+        {
+            "id": 1,
+            "action": "ADD",
+            "title": "test",
+            "fromColumnId": 2,
+            "toColumnId": 0,
+            "createdTime": "2021-04-15 17:18"
+        }
+    ]
+}
+
+```
